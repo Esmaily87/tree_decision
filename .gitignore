@@ -1,0 +1,21 @@
+# Ignore os arquivos de sistema do Mac
+.DS_store
+
+# Ignore a pasta node_modules
+node_modules
+
+# Ignore todos os arquivos de texto
+*.txt
+
+# Ignore arquivos relacionados às chaves de API
+.env
+
+# Ignore arquivos de configuração de SASS
+.sass-cache
+
+predicoes.csv
+prev_ano.ipynb
+prev_mensal.ipynb
+usd_hist_data_ano.csv
+usd_hist_data_mes.csv
+*.lock
